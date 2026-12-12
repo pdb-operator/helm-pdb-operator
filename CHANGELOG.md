@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.2] - 2026-12-12
+
+### Changed
+
+- Track operator `v0.5.3` (`appVersion`): Go 1.26.12 and `golang.org/x/net` v0.64.0 for GO-2026-6859, GO-2026-6809, GO-2026-7052, GO-2026-7051 and earlier `net/http` advisories, plus Kubernetes libraries v0.37.3 and controller-runtime v0.25.3. See the [operator changelog](https://github.com/pdb-operator/pdb-operator/blob/main/CHANGELOG.md) for details.
+
 ## [0.6.1] - 2026-10-04
 
 ### Changed
@@ -104,7 +110,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - GitHub Actions workflows (lint-test, release, DCO, check-links, community)
 - CNCF governance files
 
-[Unreleased]: https://github.com/pdb-operator/helm-pdb-operator/compare/v0.6.1...HEAD
+[Unreleased]: https://github.com/pdb-operator/helm-pdb-operator/compare/v0.6.2...HEAD
+[0.6.2]: https://github.com/pdb-operator/helm-pdb-operator/compare/v0.6.1...v0.6.2
 [0.6.1]: https://github.com/pdb-operator/helm-pdb-operator/compare/v0.6.0...v0.6.1
 [0.6.0]: https://github.com/pdb-operator/helm-pdb-operator/compare/v0.5.0...v0.6.0
 [0.5.0]: https://github.com/pdb-operator/helm-pdb-operator/compare/v0.4.0...v0.5.0
