@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.3] - 2026-12-22
+
+### Changed
+
+- Track operator `v0.5.4` (`appVersion`): maintenance windows now relax and restore the PDBs of idle workloads, plus Kubernetes libraries v0.37.4 and OpenTelemetry v1.48.0. See the [operator changelog](https://github.com/pdb-operator/pdb-operator/blob/main/CHANGELOG.md) for details.
+
 ## [0.6.2] - 2026-12-12
 
 ### Changed
@@ -110,7 +116,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - GitHub Actions workflows (lint-test, release, DCO, check-links, community)
 - CNCF governance files
 
-[Unreleased]: https://github.com/pdb-operator/helm-pdb-operator/compare/v0.6.2...HEAD
+[Unreleased]: https://github.com/pdb-operator/helm-pdb-operator/compare/v0.6.3...HEAD
+[0.6.3]: https://github.com/pdb-operator/helm-pdb-operator/compare/v0.6.2...v0.6.3
 [0.6.2]: https://github.com/pdb-operator/helm-pdb-operator/compare/v0.6.1...v0.6.2
 [0.6.1]: https://github.com/pdb-operator/helm-pdb-operator/compare/v0.6.0...v0.6.1
 [0.6.0]: https://github.com/pdb-operator/helm-pdb-operator/compare/v0.5.0...v0.6.0
